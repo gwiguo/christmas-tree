@@ -1,0 +1,19 @@
+# 私人相册与音频
+photos/*
+!photos/把照片放到这里.txt
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.aac
+
+# 导出的贺卡
+*贺卡*.html
+
+# 本地临时文件
+.session_tmps/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
